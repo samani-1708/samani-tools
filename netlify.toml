@@ -1,0 +1,15 @@
+# sehat.thesamani.com: a plain static site, separate from the tools site.
+[build]
+  # Picks up new YouTube videos on each deploy. If YouTube does not answer, the site still goes out.
+  command = "node update-videos.mjs || echo 'YouTube feed skipped'"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    # YouTube needs the site address to play videos inside the page.
+    Referrer-Policy = "strict-origin-when-cross-origin"
