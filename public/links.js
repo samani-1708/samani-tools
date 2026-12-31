@@ -5,7 +5,6 @@ const SITE = {
   draft: false,
   startLanguage: "en",                  // "en" or "hi". A link ending in ?lang=hi always opens in Hindi.
   name: { hi: "शर्मा जी की सेहत", en: "Sharma Ji Ki Sehat" },
-  degree: { hi: "डायटेटिक्स और कंप्यूटर साइंस की डिग्री", en: "degrees in dietetics and computer science" },   // use the exact names, for example "BSc Dietetics"
   email: "",
   social: { Instagram: "https://www.instagram.com/sharma_ji_ki_sehat", YouTube: "https://www.youtube.com/@sharmajikisehat", WhatsApp: "https://whatsapp.com/channel/0029VbEenVMC1FuCMnKflW0p", Facebook: "" },
 
