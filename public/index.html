@@ -35,6 +35,11 @@ nav b{font-size:20px;font-weight:800;margin-right:auto}.lnk{display:flex;flex-wr
 #about{background:var(--gold)}.me{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px;align-items:end}.me p{margin:14px 0;font-size:18px;max-width:40em}#about{padding-bottom:0}.me svg{display:block;width:100%}.me>div{padding-bottom:clamp(36px,5vw,72px);align-self:center}
 footer{background:var(--ink);color:#fff}footer p{font-size:15px;max-width:60em}
 @media(max-width:760px){.top,.two{grid-template-columns:minmax(0,1fr)}.vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.vids h3{font-size:17px}.vids p{font-size:15px}.food{grid-template-columns:6.4em minmax(0,1fr) 6.3em;font-size:15px;gap:8px}.picks li{grid-template-columns:minmax(0,1fr)}.me{grid-template-columns:minmax(0,1fr)}.me svg{width:180px}.me>div{order:-1;padding-bottom:0}.lnk{order:2;width:100%}nav b{flex:1}}
+@media(max-width:600px){.lnk{justify-content:space-between;gap:0 10px;font-size:15px}.vids{grid-template-columns:minmax(0,1fr);gap:0;margin-top:20px}
+.vids article{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);grid-template-rows:auto auto 1fr;gap:6px 14px;padding:18px 0;border-top:2px solid var(--pale)}.vids article>*{grid-column:2}.vids .pic{grid-column:1;grid-row:1/4}
+.vids article:first-child,.vids article:has(.yt,.on){grid-template-columns:minmax(0,1fr);grid-template-rows:none}.vids article:first-child{border:0;padding-top:0}.vids article:first-child>*,.vids article:has(.yt,.on)>*{grid-column:1;grid-row:auto}
+.vids h3{font-size:18px;line-height:1.25}.vids article:first-child h3{font-size:22px}.vids .btn{min-height:44px;padding:4px 14px;font-size:15px;white-space:nowrap}
+.vids article:not(:first-child) .pic i{left:8px;bottom:8px;width:44px;height:44px}.vids article:not(:first-child) .pic i::after{left:17px;top:13px;border-width:9px 0 9px 15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <div id="draft" hidden data-t="draft">Draft: anything marked "link pending" is not ready yet.</div>
