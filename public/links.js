@@ -1,4 +1,4 @@
-// Edit this file only. Put your links between the quotes, then upload the site again.
+// Videos and guides are listed here. Store products are in products.csv. Put your links between the quotes, then upload the site again.
 // Text with hi and en shows in Hindi or English, depending on the language button.
 // While draft is true, items without a link show "link pending". Set it to false before you go live: those items are then hidden.
 const SITE = {
@@ -43,11 +43,11 @@ const SITE = {
 
   // The paid guide: put its Topmate (or other shop) page in link. Never put the paid PDF itself in this folder.
   guides: [
-    { link: "https://topmate.io/sharma_ji_ki_sehat/2497676", price: "₹199",
+    { link: "https://topmate.io/sharma_ji_ki_sehat/2497676", price: "₹199", cover: "7-day-plan",
       title: { hi: "7 दिन की वेज प्रोटीन थाली", en: "7 days of veg protein thalis" },
       text: { hi: "घर के खाने से सात दिन का प्लान, खरीदारी की लिस्ट और हर थाली की कैलोरी के साथ। हिंदी और अंग्रेज़ी, दोनों में।", en: "A seven-day plan built on home food, with a shopping list and the calories in each thali. In Hindi and English." },
       button: { hi: "गाइड खरीदिए", en: "Buy the guide" } },
-    { link: "https://topmate.io/sharma_ji_ki_sehat/2499259", price: "₹99",
+    { link: "https://topmate.io/sharma_ji_ki_sehat/2499259", price: "₹99", cover: "label-guide",
       title: { hi: "लेबल पर हेल्दी लिखा है। ज़्यादा पैसे दें?", en: "Label says healthy. Should you pay extra?" },
       text: { hi: "A2 घी से डिटॉक्स चाय तक, 12 दावों की जाँच। हर दावे का नियम, रिसर्च और सस्ता विकल्प, 33 स्रोतों के साथ। हिंदी और अंग्रेज़ी, दोनों में।", en: "12 claims checked, from A2 ghee to detox tea. Each has the rule, the research and a cheaper choice, with 33 sources. In Hindi and English." },
       button: { hi: "गाइड खरीदिए", en: "Buy the guide" } },
@@ -55,13 +55,5 @@ const SITE = {
       title: { hi: "शर्मा जी की प्रोटीन पर्ची", en: "Sharma ji's protein sheet" },
       text: { hi: "2 पेज हिंदी में, 2 अंग्रेज़ी में। रोज़ की चीज़ों में कितना प्रोटीन और कितनी कैलोरी, एक नज़र में।", en: "2 pages in English and 2 in Hindi. The protein and calories in everyday foods, at a glance." },
       button: { hi: "फ्री गाइड लीजिए", en: "Get the free guide" } }
-  ],
-
-  // Affiliate links. List only things you have used yourself.
-  picks: [
-    { link: "https://link.amazon/B0iUcJ7wB", title: { hi: "रसोई का तराज़ू", en: "Kitchen scale" }, why: { hi: "सूखे और भीगे सोया चंक्स का फर्क नापने के लिए।", en: "To see the difference between dry and soaked soya chunks." } },
-    { link: "https://link.amazon/B0bPLibYO", title: { hi: "तेल नापने वाली बोतल", en: "Oil measuring bottle" }, why: { hi: "तड़के का तेल सबसे जल्दी कैलोरी बढ़ाता है।", en: "Tadka oil is the quickest way to add calories." } },
-    { link: "https://link.amazon/B07Djyu3n", title: { hi: "सोया चंक्स", en: "Soya chunks" }, why: { hi: "कम कैलोरी में ज़्यादा वेज प्रोटीन।", en: "More veg protein for fewer calories." } },
-    { link: "https://link.amazon/B0c0waZMf", title: { hi: "पॉपकॉर्न के सादे दाने", en: "Plain popcorn kernels" }, why: { hi: "घर पर बनाइए, नमक और मक्खन आपके हाथ में।", en: "Pop them at home, so you control the salt and butter." } }
   ]
 };
